@@ -1,2 +1,6 @@
 https://forums.unrealengine.com/showthread.php?94563-Unreal-Match-3-A-New-Mobile-Learning-Resource!
 
+http://www.songho.ca/opengl/gl_projectionmatrix.html
+
+http://www.codeguru.com/cpp/misc/misc/graphics/article.php/c10123/Deriving-Projection-Matrices.htm#page-3
+
