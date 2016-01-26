@@ -9,3 +9,6 @@ http://gamemath.com/download/
 http://wiki.jikexueyuan.com/project/opengl-es-guide/
 
 http://metalbyexample.com
+
+http://www.creativebloq.com/3d/inspiring-examples-3d-art-12121523
+
