@@ -134,3 +134,16 @@ https://www.youtube.com/watch?v=1qDnZroK28c
 
 https://www.youtube.com/watch?v=TVRu580sIOY
 
+http://www.obsidiandawn.com/painting-realistic-skin-textures-in-photoshop-tutorial
+
+http://www.foro3d.com/f227/skin-shading-using-multi-layered-sss-77135.html
+
+https://en.wikibooks.org/wiki/Blender_3D:_Noob_to_Pro/Every_Material_Known_to_Man/Human_Skin
+
+https://www.youtube.com/watch?v=86dFuV5eO78
+
+https://www.youtube.com/watch?v=D2Jpt30sHgA
+
+http://blender.today/p/tutorials/Gbbbbc/lets-make-a-sci-fi-hud
+
+http://blender.today/p/tutorials/Gbbbbc/lets-make-a-sci-fi-hud
