@@ -8,3 +8,4 @@ https://www.hackthissite.org
 
 http://iclass.eccouncil.org/?p=719
 
+https://www.offensive-security.com/community-projects/google-hacking-database/ (Google DB hacking)
