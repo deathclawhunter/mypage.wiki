@@ -9,3 +9,13 @@ https://www.hackthissite.org
 http://iclass.eccouncil.org/?p=719
 
 https://www.offensive-security.com/community-projects/google-hacking-database/ (Google DB hacking)
+
+https://www.dropbox.com/home/hack?preview=notes.txt (The notes for hackthissite.org tests)
+
+http://resources.infosecinstitute.com/use-firefox-browser-as-a-penetration-testing-tool-with-these-add-ons/ (firefox useful addon)
+
+https://www.concise-courses.com/security/50-firefox-pentesting-addons/ (firefox useful addon)
+
+http://www.syhunt.com/sandcat/ (Another pen test browser choice)
+
+
