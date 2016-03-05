@@ -10,7 +10,7 @@ http://iclass.eccouncil.org/?p=719
 
 https://www.offensive-security.com/community-projects/google-hacking-database/ (Google DB hacking)
 
-https://www.dropbox.com/home/hack?preview=notes.txt (The notes for hackthissite.org tests)
+https://www.dropbox.com/s/ihl6n969xhj156a/notes.txt?dl=0 (The notes for hackthissite.org tests)
 
 http://resources.infosecinstitute.com/use-firefox-browser-as-a-penetration-testing-tool-with-these-add-ons/ (firefox useful addon)
 
