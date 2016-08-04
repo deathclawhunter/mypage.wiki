@@ -17,3 +17,6 @@ http://www.gamedev.net/page/resources/_/technical/game-programming/introduction-
 
 (Octree texturing in GPU)
 http://http.developer.nvidia.com/GPUGems2/gpugems2_chapter37.html
+
+(A high level idea about dynamic octree)
+http://spikx.net/files/portfolio/2003-004.pdf
