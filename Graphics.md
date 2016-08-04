@@ -12,3 +12,5 @@ http://metalbyexample.com
 
 http://www.creativebloq.com/3d/inspiring-examples-3d-art-12121523
 
+(Very good article for optimization of collision detections)
+http://www.gamedev.net/page/resources/_/technical/game-programming/introduction-to-octrees-r3529
