@@ -1,11 +1,7 @@
-e = lim(1 + 1/x)^x (x -> 0) OR lim(1+x)^1/x (x -> ∞)
-OR
+e = lim(1 + 1/x)^x (x -> 0) OR
+
+e = lim(1+x)^1/x (x -> ∞) OR
+
 e = ∑ 1 / n! (0 - ∞ ∍ n)
 
-sfsdf
-s
-dfs
-dfs
-f
-df
 
