@@ -4,4 +4,8 @@ e = lim(1+x)^1/x (x -> ∞) OR
 
 e = ∑ 1 / n! (0 - ∞ ∍ n)
 
+Tayler Series
+
+f(x) = f^n^(a) / n! * (x – a)^n^
+
 
