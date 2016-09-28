@@ -8,6 +8,6 @@ Tayler Series
 
 f(x) = f^n^(a) / n! * (x – a)^n^
 
-
+e^x^ = e^a^ + e^a^ / 2 * x + e^a^ / 6 * x^2^ + ...
 
 
