@@ -2,7 +2,7 @@ e = lim(1 + 1/x)^x (x -> 0) OR
 
 e = lim(1+x)^1/x (x -> ∞) OR
 
-e = ∑ ~0~ ^∞^ 1 / n! (0 - ∞ ∍ n)
+e = ∑ ~0~^∞^ 1 / n! (0 - ∞ ∍ n)
 
 Tayler Series
 
