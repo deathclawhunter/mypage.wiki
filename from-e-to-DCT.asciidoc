@@ -9,3 +9,5 @@ Tayler Series
 f(x) = f^n^(a) / n! * (x – a)^n^
 
 
+
+
