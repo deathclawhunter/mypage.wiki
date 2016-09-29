@@ -30,4 +30,4 @@ Euler Formula
 
 e^xi^ = cosine(x) + i * sine(x) (According to 1.0.1 & 1.0.2 & 1.0.3)
 
-efined on the interval [−π,π]. Using the well-known Euler's formulas cosφ=eiφ+e−iφ2,sinφ=eiφ−e−iφ2i,
+
