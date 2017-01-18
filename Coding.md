@@ -12,6 +12,8 @@ Interesting C++ is_class design:
 
 `};`
 
+C::* requires the function pointer to be a member of class C while ... does not require the parameter to be in a class member. So if we call test<T>(0), it will choose test(void(C::*)(void)) over test(...) if T is a class, vise versa.
+
 SFINAE theory:
 
 https://en.wikipedia.org/wiki/Substitution_failure_is_not_an_error
